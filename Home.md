@@ -9,4 +9,4 @@ git clone https://github.com/mql-systems/Includes.git DS
 
 ## Menu
 
-<!-- [Functions]() -->
+[Functions](https://github.com/mql-systems/Includes/wiki/Functions)
