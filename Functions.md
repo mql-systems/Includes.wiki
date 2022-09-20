@@ -13,7 +13,7 @@
 #### ChartObjectsFibo (Fibo)
 
 ```mql5
-#include <DS\MultiMqlFunctions\ChartObjects\ChartObjectsFibo.mqh>
+#include <DS\Functions\MultiMql\ChartObjects\ChartObjectsFibo.mqh>
 
 datetime t1 = iTime(_Symbol, _Period, 1);
 datetime t2 = iTime(_Symbol, _Period, 10);
@@ -74,7 +74,7 @@ else
 #### CalcProfit()
 
 ```mql5
-#include <DS\MultiMqlFunctions\CalcProfit.mqh>
+#include <DS\Functions\MultiMql\CalcProfit.mqh>
 
 // Example 1
 double totalProfit = CalcProfit();
