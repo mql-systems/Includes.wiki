@@ -2,6 +2,6 @@
 
 ## Menu
 
-[Install](https://github.com/mql-systems/Includes/wiki/Install)
-[ENV](https://github.com/mql-systems/Includes/wiki/ENV)
-[Functions](https://github.com/mql-systems/Includes/wiki/Functions)
+- [Install](https://github.com/mql-systems/Includes/wiki/Install)
+- [ENV](https://github.com/mql-systems/Includes/wiki/ENV)
+- [Functions](https://github.com/mql-systems/Includes/wiki/Functions)
