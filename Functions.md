@@ -1,6 +1,16 @@
-<!-- 
+## # MQL4
+
+-
+
+## # MQL5
+
+-
+
+## # MultiMql
 
 ### ChartObjects
+
+#### ChartObjectsFibo (Fibo)
 
 ```mql5
 #include <DS\MultiMqlFunctions\ChartObjects\ChartObjectsFibo.mqh>
@@ -59,7 +69,9 @@ else
 ```
 
 
-### CalcProfit()
+### Calculate
+
+#### CalcProfit()
 
 ```mql5
 #include <DS\MultiMqlFunctions\CalcProfit.mqh>
@@ -86,4 +98,4 @@ double totalProfit = CalcProfit(NULL, "USDCHF");
 int expertMagicNumber = 123456789;
 double totalProfit = CalcProfit(NULL, NULL, expertMagicNumber);
 ```
- -->
+ 
