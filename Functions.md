@@ -10,4 +10,4 @@
 
 - [ChartObjects](https://github.com/mql-systems/Includes/wiki/ChartObjects)
 - [CalcProfit](https://github.com/mql-systems/Includes/wiki/CalcProfit)
-- [OnePointInPips](https://github.com/mql-systems/Includes/wiki/OnePipInPoints)
+- [OnePipInPoints](https://github.com/mql-systems/Includes/wiki/OnePipInPoints)
