@@ -1,14 +1,14 @@
 ## MT4
 
 ```bash
-cd YourMT4TerminalPath/MQL4/Include
+cd "YourMT4TerminalPath\MQL4\Include"
 git clone https://github.com/mql-systems/Includes.git MqlSystems
 ```
 
 ## MT5
 
 ```bash
-cd YourMT5TerminalPath/MQL5/Include
+cd "YourMT5TerminalPath\MQL5\Include"
 git clone https://github.com/mql-systems/Includes.git MqlSystems
 ```
 
