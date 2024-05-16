@@ -1,33 +1,30 @@
 ## MT4
 
 ```bash
-cd YourMT4Terminal/MQL4/Include
-git clone https://github.com/mql-systems/Includes.git DS/Include
+cd YourMT4TerminalPath/MQL4/Include
+git clone https://github.com/mql-systems/Includes.git MqlSystems
 ```
 
 ## MT5
 
 ```bash
-cd YourMT5Terminal/MQL5/Include
-git clone https://github.com/mql-systems/Includes.git DS/Include
+cd YourMT5TerminalPath/MQL5/Include
+git clone https://github.com/mql-systems/Includes.git MqlSystems
 ```
 
 ## Multi install (MT4/5)
 
 ```bash
-# Download MQL includes
+# Download MQL includes (for example, in the "D" disk)
 # ----------
-git clone https://github.com/mql-systems/Includes.git MqlIncludes/DS/Include
+D:&cd \
+git clone https://github.com/mql-systems/Includes.git MqlIncludes/MqlSystems
 
 # For MT4
 # ----------
-cd YourMT4Terminal/MQL4/Include
-mkdir DS
-ln -s MqlIncludes/DS/Include ./DS/Include
+mklink /D "YourMT4TerminalPath\MQL4\Include\MqlSystems" "D:\MqlIncludes\MqlSystems"
 
 # For MT5
 # ----------
-cd YourMT5Terminal/MQL5/Include
-mkdir DS
-ln -s MqlIncludes/DS/Include ./DS/Include
+mklink /D "YourMT5TerminalPath\MQL5\Include\MqlSystems" "D:\MqlIncludes\MqlSystems"
 ```
